@@ -9,5 +9,5 @@ i18next is the open-source way to make a site or app multilingual: the rules of 
 - ▲ [next-i18next documentation](https://www.i18next.com/next)
 - 🛠️ [i18next-cli documentation](https://www.i18next.com/cli)
 - 💬 Questions: [StackOverflow `i18next` tag](https://stackoverflow.com/questions/tagged/i18next)
-- ❤️ Sponsor the maintainers: [adrai](https://github.com/sponsors/adrai) · [jamuhl](https://github.com/sponsors/jamuhl)
+- ❤️ Sponsor on GitHub: [adrai](https://github.com/sponsors/adrai)
 - 🌍 Localization as a service by the i18next maintainers: [Locize](https://www.locize.com)
