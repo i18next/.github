@@ -1,6 +1,8 @@
 # i18next
 
-**i18next is a full-featured internationalization (i18n) ecosystem for JavaScript**. Learn once, translate everywhere: the core library, framework bindings, plugins and tooling.
+**Your site or app in more languages. Every text in a plain file in your repo.**
+
+i18next is the open-source way to make a site or app multilingual: the rules of each language, the same in React, Next, Astro and many other frameworks. Written by you or by your agent, readable by both.
 
 - 📖 [i18next documentation](https://www.i18next.com)
 - ⚛️ [react-i18next documentation](https://www.i18next.com/react)
