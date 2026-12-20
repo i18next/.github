@@ -29,7 +29,7 @@ A report that needs a key, a translation or an option that an attacker controls 
 
 If your app builds a key from outside input, check that input first: see [keys from outside input](https://www.i18next.com/overview/api#keys-from-outside-input).
 
-### i18next-cli
+### i18next-cli and the other build tools
 
 i18next-cli reads source code, also from an outside pull request in a CI, in a pre-commit hook or in an editor, where nobody would run that code. So the rule above does not carry over as it is:
 
@@ -39,6 +39,8 @@ i18next-cli reads source code, also from an outside pull request in a CI, in a p
 A report that breaks one of these three promises is a vulnerability: report it privately as described above. A crafted source that only makes the CLI slow or hungry for memory is not; please open an ordinary issue.
 
 If you run `extract` on an outside pull request, take the config and any JS or TS resource files from your own branch: they are code.
+
+The same holds for the other i18next tools that run at build time, such as i18next-resources-for-ts, i18next-gettext-converter and i18next-v4-format-converter: what they run is code (their command line, a module it names, resource files in JS or TS), and the files they convert are data.
 
 ## Supported Versions
 
