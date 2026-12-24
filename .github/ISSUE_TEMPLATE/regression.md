@@ -19,6 +19,11 @@ Worked up to version: X.X.X
 
 Stopped working in version: Y.Y.Y
 
+## Which app hit this?
+
+Your app or setup: framework, bundler, backends and plugins. Needed when an earlier major version than the current one
+broke it; without an app, such a report is closed with thanks.
+
 ## To Reproduce
 
 A [minimal reproducible example](https://stackoverflow.com/help/minimal-reproducible-example)

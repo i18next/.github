@@ -7,16 +7,22 @@ test and secure for a long time, and every release reaches all of those projects
 
 Please open an issue before a pull request. When a maintainer confirms in the issue that we take it (the issue gets the
 `confirmed` label), a pull request is welcome. A pull request without a confirmed issue is closed with thanks, without
-a review. Except:
+a review.
+
+We confirm a bug when a real app hit it, reported by someone it affects. A bug found only by testing or reading the
+code is closed with thanks, unless it is a regression from the current major version.
+
+No confirmed issue is needed for:
 
 - security reports: privately, see [SECURITY.md](SECURITY.md), never in a public issue or pull request
-- a regression: a pull request that names the version that broke it may come right away
+- a regression from the current major version: a pull request that names the version that broke it may come right away
 - typo and documentation fixes
 
 ## What we merge
 
 - a fix for a problem a real app hit: an issue with a reproduction that names the app or setup
-- a regression: something that worked in an earlier version
+- a regression from the current major version: something that worked in an earlier version. An older one needs a real
+  app that hit it, like any other fix
 - a security fix (report it privately first, see [SECURITY.md](SECURITY.md))
 - a change that makes the code simpler: it removes more than it adds
 

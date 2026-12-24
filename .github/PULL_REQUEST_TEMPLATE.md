@@ -11,7 +11,7 @@ Documentation lives in https://github.com/i18next/www
 <!--
 Link the issue a maintainer confirmed (label `confirmed`): Fixes #...
 Without one, the pull request is closed with thanks, without a review: please open an issue first.
-Not needed for a regression (name the version that broke it) or a typo or documentation fix.
+Not needed for a regression from the current major version (name the version that broke it) or a typo or documentation fix.
 -->
 
 #### Checklist
