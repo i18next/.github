@@ -21,8 +21,8 @@ Stopped working in version: Y.Y.Y
 
 ## Which app hit this?
 
-Your app or setup: framework, bundler, backends and plugins. Needed when an earlier major version than the current one
-broke it; without an app, such a report is closed with thanks.
+Your app or setup: framework, bundler, backends and plugins. A regression found only by testing or comparing versions,
+without an app that hit it, is closed with thanks.
 
 ## To Reproduce
 

@@ -35,9 +35,9 @@ A clear and concise description of what you expected to happen.
 
 ## Which app hit this?
 
-Your app or setup: framework, bundler, backends and plugins. A problem a real app hit is what we fix; a bug found only by
-testing or reading the code is closed with thanks. Please don't open a pull request before a maintainer confirmed this
-issue.
+Your app or setup: framework, bundler, backends and plugins. A problem a real app hit is what we fix; a bug found only
+by testing, comparing versions or reading the code is closed with thanks. Please don't open a pull request before a
+maintainer confirmed this issue.
 
 ## Your Environment
 
